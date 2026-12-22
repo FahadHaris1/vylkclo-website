@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1125" viewBox="0 0 900 1125" role="img" aria-label="Heavy Hoodie 05 FRONT">
+  <rect width="900" height="1125" fill="#080808"/>
+  <rect x="24" y="24" width="852" height="1077" fill="none" stroke="#A3A3A3" stroke-width="2"/>
+  <line x1="24" y1="110" x2="876" y2="110" stroke="#A3A3A3" stroke-width="1.5"/>
+  <text x="54" y="78" fill="#F5F3EF" font-family="Arial Black, sans-serif" font-size="26" letter-spacing="6">VYLKCLO</text>
+  <text x="846" y="78" text-anchor="end" fill="#A3A3A3" font-family="monospace" font-size="18" letter-spacing="3">VYLK-HDY-005 // FRONT</text>
+  <g transform="translate(450, 520)" stroke="#F5F3EF" stroke-width="3" fill="none">
+    <path d="M-140,-180 L-85,-225 Q0,-195 85,-225 L140,-180 L225,-110 L185,-30 L135,-65 L135,210 L-135,210 L-135,-65 L-185,-30 L-225,-110 Z"/>
+       <path d="M-65,-215 Q0,-285 65,-215 Q40,-165 0,-165 Q-40,-165 -65,-215 Z"/>
+       <rect x="-75" y="65" width="150" height="85" rx="4"/>
+    <text x="0" y="15" text-anchor="middle" fill="#F5F3EF" stroke="none" font-family="Arial Black, sans-serif" font-size="28" letter-spacing="8">VYLKCLO</text>
+  </g>
+  <line x1="24" y1="965" x2="876" y2="965" stroke="#A3A3A3" stroke-width="1.5"/>
+  <text x="450" y="1018" text-anchor="middle" fill="#F5F3EF" font-family="monospace" font-size="20" letter-spacing="3">[PLACEHOLDER — REPLACE WITH PRODUCT PHOTO]</text>
+  <text x="450" y="1058" text-anchor="middle" fill="#A3A3A3" font-family="Arial, sans-serif" font-size="18" letter-spacing="2">Heavy Hoodie 05 (FRONT)</text>
+</svg>

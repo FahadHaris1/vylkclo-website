@@ -1,0 +1,46 @@
+@media (min-width: 640px) {
+  .form-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.3fr 1fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 900px) {
+  .primary-nav {
+    display: flex;
+  }
+
+  .mobile-menu-btn {
+    display: none;
+  }
+
+  .editorial-split {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+
+  .pdp-grid {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .cart-item-card {
+    grid-template-columns: 76px 1fr;
+  }
+
+  .cart-item-subtotal {
+    grid-column: 1 / -1;
+    text-align: left !important;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--border-dark);
+  }
+}
