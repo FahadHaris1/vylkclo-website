@@ -162,6 +162,102 @@ const products = [
     inStock: true,
     featured: true,
   },
+  
+  {
+    id: 3,
+    name: "Unisex Oversized Classic T-Shirt",
+    slug: "unisex-oversized-tee-02",
+    sku: "VYLK-OVR-002",
+    category: "Oversized T-Shirts",
+
+    originalPrice: 999,
+    discountedPrice: 799,
+
+    // Default images - Navy Blue
+    images: [
+      "images/oversized-black-fv-02.png",
+      "images/oversized-black-bv-02.png",
+    ],
+
+    imageAlts: [
+      "VYLKCLO black oversized T-shirt front view",
+      "VYLKCLO black oversized T-shirt back view",
+    ],
+
+    sizes: ["XS", "S", "M", "L", "XL", "XXL"],
+
+    colors: ["Black", "Light Pink", "Lavender", "Navy Blue"],
+
+    // Separate images for each colour
+    colorImages: {
+      "Navy Blue": [
+        "images/oversized-navyblue-fv-02.png",
+        "images/oversized-navyblue-bv-02.png",
+      ],
+
+      "Light Pink": [
+        "images/oversized-lightpink-fv-02.png",
+        "images/oversized-lightpink-bv-02.png",
+      ],
+
+      "Lavender": [
+        "images/oversized-lavender-fv-02.png",
+        "images/oversized-lavender-bv-02.png",
+      ],
+
+      "Black": [
+        "images/oversized-black-fv-02.png",
+        "images/oversized-black-bv-02.png",
+      ],
+    },
+
+    description: `
+      Meet your new everyday streetwear essential from VYLKCLO.
+      Designed for those who appreciate comfort and effortless style,
+      this oversized T-shirt brings together premium cotton fabric
+      and a relaxed silhouette.
+
+      FABRIC & QUALITY
+      Made from 100% cotton with a 240 GSM fabric weight, this T-shirt
+      offers a substantial feel and a structured drape while keeping
+      you comfortable throughout the day.
+
+      OVERSIZED FIT
+      Designed with a relaxed unisex oversized silhouette, extra body
+      length and dropped sleeves for that effortless streetwear look.
+      Enjoy a laid-back fit that works well for everyday styling.
+
+      PRODUCT DETAILS
+      • Fabric: 100% Cotton
+      • Fabric Weight: 240 GSM
+      • Fit: Unisex Oversized Fit
+      • Sleeve Style: Dropped Sleeves
+      • Available Colours: Black, Light Pink, Lavender, Navy Blue
+      • Available Sizes: XS, S, M, L, XL, XXL
+
+      CARE INSTRUCTIONS
+      • Turn inside out before washing.
+      • Wash in cold water.
+      • Use a gentle wash cycle where possible.
+      • Tumble dry on low heat.
+      • Turn inside out before ironing.
+      • Avoid ironing directly over the printed design.
+
+      SIZE & FIT
+      This T-shirt has a relaxed oversized fit.
+      Please check the size chart and garment measurements
+      before selecting your size.
+    `,
+
+    seoTitle: "240 GSM Unisex Oversized T-Shirt | VYLKCLO",
+
+    seoDescription:
+      "Discover VYLKCLO Unisex Oversized Classic T-Shirts in Black, Light Pink, Lavender and Navy Blue. Made from 100% cotton 240 GSM fabric with a relaxed oversized fit and dropped sleeves. Available in XS to XXL.",
+
+    inStock: true,
+    featured: true,
+  },
+
 
   
 ];
