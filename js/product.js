@@ -255,9 +255,7 @@
           <h1 id="size-guide-title" class="dialog-title">Size Guide (Inches)</h1>
           <button type="button" id="close-size-guide-btn" class="icon-btn" aria-label="Close size guide">✕</button>
         </div>
-        <p style="color: var(--text-concrete); font-size: 0.9rem; margin-top: 0">
-          Placeholder measurements — update with your exact Qikink garment spec chart.
-        </p>
+        
         <table class="size-table">
           <thead>
             <tr>
@@ -267,11 +265,12 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td>S</td><td>40</td><td>27</td></tr>
-            <tr><td>M</td><td>42</td><td>28</td></tr>
-            <tr><td>L</td><td>44</td><td>29</td></tr>
-            <tr><td>XL</td><td>46</td><td>30</td></tr>
-            <tr><td>XXL</td><td>48</td><td>31</td></tr>
+            <tr><td>XS</td><td>40</td><td>27</td></tr>
+            <tr><td>S</td><td>42</td><td>28</td></tr>
+            <tr><td>M</td><td>44</td><td>29</td></tr>
+            <tr><td>L</td><td>46</td><td>30</td></tr>
+            <tr><td>XL</td><td>48</td><td>31</td></tr>
+            <tr><td>XXL</td><td>50</td><td>32</td></tr>
           </tbody>
         </table>
       </dialog>
