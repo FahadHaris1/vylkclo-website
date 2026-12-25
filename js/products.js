@@ -40,7 +40,7 @@ const products = [
   and a relaxed silhouette.
 
   FABRIC & QUALITY
-  Made from 100% cotton with a 240 GSM fabric weight, this T-shirt
+  Made from 100% cotton with a 180 GSM fabric weight, this T-shirt
   offers a substantial feel and a structured drape while keeping
   you comfortable throughout the day.
 
@@ -51,7 +51,7 @@ const products = [
 
   PRODUCT DETAILS
   • Fabric: 100% Cotton
-  • Fabric Weight: 240 GSM
+  • Fabric Weight: 180 GSM
   • Fit: Unisex Oversized Fit
   • Sleeve Style: Dropped Sleeves
   • Colour: Navy Blue
@@ -71,10 +71,10 @@ const products = [
   before selecting your size.
   `,
 
-    seoTitle: "240 GSM Unisex Oversized T-Shirt Navy Blue | VYLKCLO",
+    seoTitle: "180 GSM Unisex Oversized T-Shirt Navy Blue | VYLKCLO",
 
     seoDescription:
-      "Discover the VYLKCLO Unisex Oversized Classic T-Shirt in Navy Blue. Made from 100% cotton 240 GSM fabric with a relaxed oversized fit and dropped sleeves. Available in XS to XXL.",
+      "Discover the VYLKCLO Unisex Oversized Classic T-Shirt in Navy Blue. Made from 100% cotton 180 GSM fabric with a relaxed oversized fit and dropped sleeves. Available in XS to XXL.",
 
     inStock: true,
     featured: true,
@@ -218,7 +218,7 @@ const products = [
       and a relaxed silhouette.
 
       FABRIC & QUALITY
-      Made from 100% cotton with a 240 GSM fabric weight, this T-shirt
+      Made from 100% cotton with a 180 GSM fabric weight, this T-shirt
       offers a substantial feel and a structured drape while keeping
       you comfortable throughout the day.
 
@@ -229,7 +229,7 @@ const products = [
 
       PRODUCT DETAILS
       • Fabric: 100% Cotton
-      • Fabric Weight: 240 GSM
+      • Fabric Weight: 180 GSM
       • Fit: Unisex Oversized Fit
       • Sleeve Style: Dropped Sleeves
       • Available Colours: Black, Light Pink, Lavender, Navy Blue
@@ -249,10 +249,10 @@ const products = [
       before selecting your size.
     `,
 
-    seoTitle: "240 GSM Unisex Oversized T-Shirt | VYLKCLO",
+    seoTitle: "180 GSM Unisex Oversized T-Shirt | VYLKCLO",
 
     seoDescription:
-      "Discover VYLKCLO Unisex Oversized Classic T-Shirts in Black, Light Pink, Lavender and Navy Blue. Made from 100% cotton 240 GSM fabric with a relaxed oversized fit and dropped sleeves. Available in XS to XXL.",
+      "Discover VYLKCLO Unisex Oversized Classic T-Shirts in Black, Light Pink, Lavender and Navy Blue. Made from 100% cotton 180 GSM fabric with a relaxed oversized fit and dropped sleeves. Available in XS to XXL.",
 
     inStock: true,
     featured: true,
