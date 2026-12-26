@@ -87,8 +87,8 @@ const products = [
     sku: "VYLK-SWP-002",
     category: "Sweatpants",
 
-    originalPrice: 999,
-    discountedPrice: 750,
+    originalPrice: 1199,
+    discountedPrice: 899,
 
     // Default images
     images: [
