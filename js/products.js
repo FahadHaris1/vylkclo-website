@@ -17,6 +17,7 @@ const products = [
     slug: "unisex-oversized-tee-01",
     sku: "VYLK-OVR-001",
     category: "Oversized T-Shirts",
+    sizeChartId: "oversized-tshirt",
     originalPrice: 899,
     discountedPrice: 699,
 
@@ -86,6 +87,7 @@ const products = [
     slug: "trilayer-comfort-sweatpants",
     sku: "VYLK-SWP-002",
     category: "Sweatpants",
+    sizeChartId: "trilayer-sweatpants",
 
     originalPrice: 1199,
     discountedPrice: 899,
@@ -169,6 +171,7 @@ const products = [
     slug: "unisex-oversized-tee-02",
     sku: "VYLK-OVR-002",
     category: "Oversized T-Shirts",
+    sizeChartId: "oversized-tshirt",
 
     originalPrice: 999,
     discountedPrice: 799,
